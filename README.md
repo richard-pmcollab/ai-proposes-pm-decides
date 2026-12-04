@@ -123,8 +123,7 @@ Each agent folder has a `workflow.json` (the file you import into n8n), a README
 
 ---
 
-**Author:** Casper Richard<br>
-**Published:** Dec 1, 2026
+**Author:** Casper Richard
 
 **If this helps your team, ⭐ the repo and tell me what you'd add.**
 
