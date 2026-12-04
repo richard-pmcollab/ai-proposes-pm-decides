@@ -3,11 +3,19 @@
 **Seven open-source AI agents for project managers, built in n8n.**
 They do the weekly grunt work: status reports, meeting actions, stakeholder updates, request triage, retros, RAID and schedule checks. Then they bring the PM **one clear proposal** to approve or reject. Nothing is written to any system without the PM's OK, and every decision is logged.
 
+## Quick start
+
+Try one agent in n8n (the free trial works), with [Gemini and Outlook connected](INSTALL.md#2-connect-gemini-and-outlook-to-n8n-both-paths):
+
+1. **Set up:** import [`00-setup/workflow.json`](00-setup/workflow.json) and click **Execute workflow**.
+2. **Install:** import [`04-intake-triage/workflow.json`](04-intake-triage/workflow.json), pick your credentials, and put your email in the **Settings** box.
+3. **Run:** click **Execute workflow** and submit a request. You get [a decision email like this one](#how-a-decision-works), and nothing is written until you approve.
+
+**Want all seven?** On paid or self-hosted n8n, `node installer/install.mjs` imports them in one go (beta). Click-by-click help for every setup: **[INSTALL.md](INSTALL.md)**.
+
 > Let AI chase the updates. Let people make the decisions.
 
 `n8n` · `Agentic AI` · `Human-in-the-loop` · `Project Management` · `PMO`
-
-**Install:** download the zip and open the folder in **Claude Code**, then type *"install the PM agents"*. Or run `node installer/install.mjs` yourself. Step-by-step help for every setup, including the n8n free trial: **[INSTALL.md](INSTALL.md)**.
 
 ---
 
